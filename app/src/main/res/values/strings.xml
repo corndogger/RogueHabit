@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Slate</string>
+    <string name="widget_pulse_name">Pulse</string>
+    <string name="widget_pulse_desc">Today completion</string>
+    <string name="widget_tasks_name">Tasks</string>
+    <string name="widget_tasks_desc">Today checklist</string>
+</resources>
